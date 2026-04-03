@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant Dépannage</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .chatbox { border: 1px solid #ccc; padding: 10px; width: 300px; height: 400px; overflow-y: scroll; }
+        .input { margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Assistant Dépannage Chatbot</h1>
+    <div class="chatbox">
+        <!-- Chat messages will appear here -->
+    </div>
+    <input class="input" type="text" placeholder="Type your message here..." />
+    <button onclick="sendMessage()">Send</button>
+
+    <script>
+        function sendMessage() {
+            const input = document.querySelector('.input');
+            const chatbox = document.querySelector('.chatbox');
+            const message = input.value;
+            chatbox.innerHTML += `<div>${message}</div>`;
+            input.value = '';
+        }
+    </script>
+</body>
+</html>
